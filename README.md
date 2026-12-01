@@ -6,6 +6,9 @@
 [![FFmpeg](https://img.shields.io/badge/FFmpeg-6+-007808?style=flat&logo=ffmpeg)](https://ffmpeg.org)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
+> NOTE: yellowbird deployments are currently down because of aws uptime infra cost (consumed around ~130$ credits within 3 months). here's a good read on saving up aws costs with yellowbird https://x.com/dextertwts/status/2116080347016523974
+> https://x.com/dextertwts/status/2110996965706371387 is an archive of the workflow when the site was up, feel free to explore the repository and the code :)
+
 YellowBird is a high-throughput, fault-tolerant media processing pipeline written in Go. It decouples media ingestion from compute-intensive video transformations using Redis Streams consumer groups, transactional state coordination in PostgreSQL, and a distributed FFmpeg worker pool.
 
 The system is designed for production reliability: **at-least-once job delivery**, **worker crash recovery via PEL claims**, **dead-letter queuing (DLQ)**, **concurrency-safe status aggregation with row-level locks**, and **deduplicated source media caching**.
